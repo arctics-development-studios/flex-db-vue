@@ -1,0 +1,19 @@
+{
+  "name": "@arctics/flex-db-vue",
+  "version": "2.6.0",
+  "exports": "./mod.ts",
+  "description": "Reactive Flex-DB composables for Vue 3 applications. Zero-boilerplate data fetching, automatic request lifecycle management, and full TypeScript safety — built on Vue's Composition API.",
+  "license": "Apache-2.0",
+  "publish": {
+    "include": ["src/**/*.ts", "mod.ts", "README.md", "LICENSE"],
+    "exclude": ["src/**/*.test.ts"]
+  },
+  "imports": {
+    "@arctics/flex-db-sdk": "jsr:@arctics/flex-db-sdk@^2.6.0",
+    "vue": "npm:vue@^3.4.0"
+  },
+  "compilerOptions": {
+    "strict": true,
+    "lib": ["DOM", "DOM.Iterable", "ESNext"]
+  }
+}
